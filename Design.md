@@ -18,11 +18,12 @@
   ├── Cargo.toml
   └── src
       ├── lib.rs
+      ├── bin        // Contains code for client programs (CLI, server, etc.)
       ├── analysis   // In-depth analysis features
+      ├── api        // The API implementation that clients use
+      ├── arch       // Code for handling different architectures and program formats
       ├── core       // Main debugger code
-      ├── formats    // Code for program formats (ELF, PE, etc.)
-      ├── loaders    // Loaders for the program formats
-      ├── stubs      // OS specific stubs that allow rdbg to work on different systems
+      ├── sys        // OS specific stubs that allow rdbg to work on different systems
       └── util       // Utility files
 ```
 
